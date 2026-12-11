@@ -1,0 +1,20 @@
+{
+  "name": "facebook_wda",
+  "package": "facebook-wda",
+  "version": "1.0.0",
+  "title": "مكتبة facebook_wda للغة APL",
+  "description": "مكتبة wda للغة APL. كلمات عربية للغة APL تلف حزمة wda.",
+  "entry": "facebook_wda_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "facebook-wda"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "facebook_wda"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-facebook_wda"
+}
