@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة facebook_wda للغة APL
 
 مكتبة wda للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wda`.
